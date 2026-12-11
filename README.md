@@ -23,13 +23,15 @@ You will need VICE's c1541 tool installed.
 
 ## Extract the prg from Impossible Mission+5DFH disk (1997)
 
-    c1541 -attach 'Impossible Mission.d64' -read 'i.mission+5Z_rem'
+    c1541 -attach 'Impossible Mission.d64' -read 'i.mission+5Z/rem'
+
+NOTE: This saves a file named 'i.mission+5Z_rem'
 
 ## Apply the patch
 
 Needs Python 3.6 or later, no extra packages.
 
-    python3 apply_patch.py i.mission+5Z_remg im-kawari.patch . --d64 kawari-im.d64
+    python3 apply_patch.py i.mission+5Z_rem im-kawari.patch . --d64 kawari-im.d64
 
 You should see:
 
